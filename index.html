@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2 Player Games</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- LINK TO CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- LINK TO JS (defer is important!) -->
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">2 Player <span>Games</span></div>
+    </header>
+
+    <main>
+        <!-- MENU -->
+        <div id="view-menu" class="view active">
+            <div class="game-grid">
+                
+                <div id="card-ttt" class="card" data-c="pink">
+                    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M10 20h4V4h-4v16zm-6 0h4V4H4v16zM20 4h-4v16h4V4z" fill="var(--p1)"/></svg></div>
+                    <h3>Tic Tac Toe</h3>
+                </div>
+
+                <div id="card-rps" class="card" data-c="yellow">
+                    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M21 9a2.5 2.5 0 0 0-5 0v-2a2.5 2.5 0 0 0-5 0V3.5a2.5 2.5 0 0 0-5 0v10.3c0 1.2.4 2.3 1.1 3.2L12 22h8c.6 0 1-.4 1-1V9z" fill="#F4D03F"/></svg></div>
+                    <h3>RPS</h3>
+                </div>
+
+                <div id="card-c4" class="card" data-c="blue">
+                    <div class="card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="4" fill="#AEC6CF"/><circle cx="18" cy="6" r="4" fill="#AEC6CF"/><circle cx="6" cy="18" r="4" fill="#AEC6CF"/><circle cx="18" cy="18" r="4" fill="#AEC6CF"/></svg></div>
+                    <h3>Connect 4</h3>
+                </div>
+
+                <div id="card-db" class="card" data-c="mint">
+                    <div class="card-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" stroke="var(--p2)" stroke-width="4" fill="none"/></svg></div>
+                    <h3>Dots & Boxes</h3>
+                </div>
+
+                <div id="card-go" class="card" data-c="purple">
+                    <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h10v2H7V7zm0 4h10v2H7v-2zm0 4h10v2H7v-2z" fill="#E6E6FA"/></svg></div>
+                    <h3>Gomoku</h3>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- GAME ARENA -->
+        <div id="view-game" class="view">
+            <div class="arena-header">
+                <button id="btn-home" class="btn-icon">↩</button>
+                <div class="score-wrap">
+                    <div id="badge-p1" class="badge p1 active">P1: <span id="s-p1">0</span></div>
+                    <div id="badge-p2" class="badge p2">P2: <span id="s-p2">0</span></div>
+                </div>
+            </div>
+            <div id="status" class="status">Player 1's Turn</div>
+            <div id="game-board"></div>
+            <button id="btn-restart" class="btn-restart">Restart Round</button>
+        </div>
+    </main>
+
+</body>
+</html>
